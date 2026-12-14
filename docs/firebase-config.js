@@ -12,12 +12,13 @@ export const firebaseConfig = {
   appId: "1:1059695027265:web:f025f8c7e01bf61187d2c0"
 };
 
-// App Check debug token (registered as "sakawa-guard-live" in the console).
+// App Check debug token: cleared for production (was registered as
+// "sakawa-guard-live" in the console during the demo build).
 // The hackathon explicitly allows debug tokens in submissions; App Check is
 // enforced for Firebase AI Logic, so this token lets the hosted build call the
 // cloud fallback. Rotate before going to production.
-export const appCheckDebugToken = "6F2C9A41-7D3E-4B8A-9C51-E2A7D40F91B3";
+export const appCheckDebugToken = "";
 
-// reCAPTCHA Enterprise site key for production App Check (not needed for the
-// demo build, which runs on the debug token above).
-export const reCaptchaSiteKey = "";
+// reCAPTCHA Enterprise site key for App Check (key: sakawa-guard-pages,
+// domains: rokeita.github.io). Live in production from 14 Dec 2026.
+export const reCaptchaSiteKey = "6LfiJDQuAAAAAHfXOPQQIZXfkiuacpYnhAPVoXSg";
